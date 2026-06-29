@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Srowee | Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#0f172a;
+            color:white;
+            line-height:1.6;
+        }
+
+        header{
+            background:#111827;
+            padding:20px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            position:sticky;
+            top:0;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:25px;
+            transition:.3s;
+        }
+
+        nav a:hover{
+            color:#38bdf8;
+        }
+
+        .hero{
+            min-height:90vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            padding:40px;
+        }
+
+        .hero h1{
+            font-size:56px;
+        }
+
+        .hero h1 span{
+            color:#38bdf8;
+        }
+
+        .hero p{
+            color:#cbd5e1;
+            margin:20px 0;
+            max-width:650px;
+        }
+
+        .btn{
+            display:inline-block;
+            background:#38bdf8;
+            color:#111;
+            padding:14px 28px;
+            border-radius:8px;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        section{
+            padding:80px 8%;
+        }
+
+        h2{
+            margin-bottom:20px;
+            font-size:34px;
+            color:#38bdf8;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:#1e293b;
+            padding:25px;
+            border-radius:12px;
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-6px);
+        }
+
+        footer{
+            text-align:center;
+            padding:30px;
+            color:#94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Srowee</h2>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Hello, I'm <span>Srowee</span></h1>
+
+        <p>
+            A passionate student interested in medicine,
+            forensic science, biology, research, and creative design.
+            I enjoy solving problems, learning new skills,
+            and building meaningful projects.
+        </p>
+
+        <a href="#projects" class="btn">View My Work</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        I'm Srowee, a motivated learner with interests in
+        medical science, forensic pathology, biology,
+        scientific research, and digital creativity.
+        My goal is to combine science and innovation
+        to create a positive impact.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Science Project</h3>
+            <p>
+                Environmental research and data collection
+                for a school science competition.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>
+                A responsive website showcasing my
+                education, projects, and achievements.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Creative Design</h3>
+            <p>
+                Posters, infographics, and educational
+                visual content.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="skills">
+
+    <h2>Skills</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            Biology
+        </div>
+
+        <div class="card">
+            Scientific Research
+        </div>
+
+        <div class="card">
+            Critical Thinking
+        </div>
+
+        <div class="card">
+            HTML & CSS
+        </div>
+
+        <div class="card">
+            Graphic Design
+        </div>
+
+        <div class="card">
+            Presentation Skills
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <h2>Contact</h2>
+
+    <p>Email: srowee@example.com</p>
+    <p>GitHub: github.com/srowee</p>
+    <p>LinkedIn: linkedin.com/in/srowee</p>
+
+</section>
+
+<footer>
+    © 2026 Srowee. All rights reserved.
+</footer>
+
+</body>
+</html>
